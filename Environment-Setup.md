@@ -24,12 +24,17 @@ If you are unfamiliar with using the terminal, it is recommended you try out som
 ## Installing Python
 > **Safe to skip this section if:** 
 > - You can run `python --version` in a terminal and see something like `Python 3.10.4` as a result (version should be greater than 2)
+> - You have poetry installed as a package
 
 Now its time to install python, which is what the bot is written in! You can install python from [here](https://www.python.org/downloads/). Once it is installed, run the following commands in a terminal to make sure that you can run python properly:
 
 `source ~/.bash_profile` (Or just re-start your terminal
 
 `python --version`
+
+Now that we have Python, we can use pip. Pip is a Python package installer. For now, let’s install poetry, which is a Python package that this project needs to run. To install poetry, run the following command:
+`pip install poetry`
+
 
 ---
 ## Getting Git Setup
@@ -62,6 +67,12 @@ Then, in your terminal, type `git clone <the copied url>`. Now, if you type `pwd
 ---
 ## Getting Your Bot Setup
 > **Safe to skip this section if:** 
-> - TODO
+> - You have a discord bot token
+> - You are able to run the spritebot code in a test server
 
-TODO
+So now we have the tools to run and edit code, and we have a copy of the repository setup locally. Now it’s nearly time to run it!
+
+First things first: we have a few more Python packages we will need to install for this code to work. Since we have poetry installed, we can `cd` into the repo and use the following command and poetry will take care of installing all of the remaining dependencies for this project:
+
+`poetry install`
+
