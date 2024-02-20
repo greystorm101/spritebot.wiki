@@ -1,7 +1,7 @@
 # Setting Up Your Environment
 ---
 
-This section will go over how to setup everything you will need to run and start contributing to the spritebot. This tutorial assumes that you are unfamiliar with things like git, python, and other similar concepts. The top of each section will have a quick blurb to help you decide if it is safe to skip that section or not
+This section will go over how to setup everything you will need to run and start contributing to the spritebot. At the end, you should have your own version of the bot running in a test server. This tutorial assumes that you are unfamiliar with things like git, python, and other similar concepts. The top of each section will have a quick blurb to help you decide if it is safe to skip that section or not
 
 ---
 ## Setting Up An IDE
@@ -76,3 +76,29 @@ First things first: we have a few more Python packages we will need to install f
 
 `poetry install`
 
+Now you will need to create a discord bot, and generate a bot key. You can follow the instructions [here](https://discordpy.readthedocs.io/en/stable/discord.html). You should also generate an invite link so you can invite your bot into a test server. Make sure you also enable intents on the bot you just created, or you will get errors when you try to run. 
+
+![](https://github.com/greystorm101/spritebot/blob/main/images/here.PNG)
+
+
+Now that you have a bot secret generated, copy the [.env-example file](https://github.com/greystorm101/spritebot/blob/main/src/.env-example) into a new file called `.env` and put your secret key at the top.
+
+_Note: the bot key is the password to your bot. Do not share it with anyone, and do not commit any files that have the key in it to the repo. By default, the `.env` file will not be added to any commits you make_
+
+You will also see in the `.env` file that there are several other variables for channel and tag ids. You can ignore this for now, but you will need to fill them in eventually to run certain commands in the bot.
+
+
+
+Now that we have our bot credentials, we should be able to run our bot! In terminal, run the following command: 
+
+`poetry run python src/bot.py`
+
+You should see a message saying it connected to a shard. Then, go to the test discord server that you setup and type the following command: 
+
+`!help`
+
+
+If everything worked, you should see the bot respond with a list detailing all the other commands you can run (most of those commands listed will probably fail if you try to run them, since it requires specific things to be set up in your server and env file)
+
+
+Congrats on getting the bot setup! The hard part is now done!
