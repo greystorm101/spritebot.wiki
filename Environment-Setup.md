@@ -37,4 +37,31 @@ Now its time to install python, which is what the bot is written in! You can ins
 > - You have this repo forked locally
 > - You have git set up, and can run `git --version`
 
-Now lets get a copy of the code set up so you can run it locally.
+Now lets get a copy of the code set up so you can run it locally. First, lets ensure you have git installed locally. It is more likely than not that it is already installed, you can check by running `git --version`. If not, you can follow [this guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). 
+
+Now that git is installed, lets configure your credentials in git. Type the following commands in terminal (substituting your name/email in where appropriate). If you have not already, you should also create a github account with your email.
+
+`$ git config --global user.name "John Doe"`
+
+`$ git config --global user.email johndoe@example.com`
+
+Now we need to set up SSH keys so we can push and pull code from our local computer. I recommend you follow [this guide](https://medium.com/@gpp/configuring-ssh-key-for-github-9d2416a377ae) if this is your first time generating ssh keys.
+
+
+Next, you are going to fork this repo (see image below). This will create your own version of the codebase that you can download, run, edit, and most importantly make merger requests with.
+![image](https://github.com/greystorm101/spritebot/assets/96562136/e5abea64-fb40-4ba5-933c-5553b9a6b054)
+
+Now that you have forked this repo, you should be able to clone your copy of it on your local machine! Click the "Code" button and copy the HTTPS clone url.
+
+![image](https://github.com/greystorm101/spritebot/assets/96562136/ddca1b74-55e5-48d8-84c7-89b573671a01)
+
+
+Then, in your terminal, type `git clone <the copied url>`. Now, if you type `pwd`, you should see a new folder containing all the code in the repo!
+
+
+---
+## Getting Your Bot Setup
+> **Safe to skip this section if:** 
+> - TODO
+
+TODO
