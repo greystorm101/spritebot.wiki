@@ -145,4 +145,13 @@ Run your code, and you should be able to do this:
 
 ![image](https://github.com/greystorm101/spritebot/assets/96562136/7329acab-d0ce-44e9-afc8-e61944690ce0)
 
+-----
+## Extra Practice
 
+There is a lot more you can do here, so I'll make a few suggestions for things to try implementing to get yourself familiar with how to write code for the bot:
+
+- Update this cog so it responds with the name of the user who initiated the call. (Take a look at the context documentation)
+- Add support so the user can add more than one name, and the bot will reply multiple times (you'll probably want to make your function input look like this: `async def hello(self, ctx: Context, *args)`)
+
+**This one is for really extra credit**
+- Implement some [view interactions](https://guide.pycord.dev/interactions/ui-components/buttons). You can reference some of the code that already exists in `zigzag.py` and `chansey.py`
