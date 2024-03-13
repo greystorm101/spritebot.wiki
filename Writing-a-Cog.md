@@ -21,7 +21,7 @@ async def setup(bot:Bot):
 ```
 
 I'll explain what's going on here a bit: 
-- First, we are first importing our dependencies, then creating a [class](https://realpython.com/python-classes) called `HelloWorld` which extends from the Cog class.
+- First, we are importing our dependencies, then creating a [class](https://realpython.com/python-classes) called `HelloWorld` which extends from the Cog class.
 - Then we create a very simple constructor that just stores the Bot for our object so we can reference it later. 
 - Lastly, we add the `setup` function which adds the cog to the bot. This function will be called when the bot starts up, so any cog-specific startup code you want can be put there. For this example, we just need the bare-bones of adding the cog to the bot and printing a message to show that we have added the cog sucesfully.
 
